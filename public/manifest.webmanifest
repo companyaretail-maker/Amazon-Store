@@ -1,0 +1,17 @@
+{
+  "name": "Amazon Seller Central — A1 Retail Sneaker Company",
+  "short_name": "Seller Central",
+  "description": "Official Amazon Seller Storefront and Financial Portal for A1 Retail Sneaker Company.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#131921",
+  "icons": [
+    {
+      "src": "/assets/aistudio/OIP__3__67ed6f38.png",
+      "sizes": "277x277",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

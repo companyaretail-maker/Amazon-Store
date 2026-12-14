@@ -1,0 +1,8 @@
+{
+  "name": "Amazon Seller Store",
+  "description": "Amazon Seller Central powered e-commerce storefront and merchant operations console for A1 Retail Sneaker Company featuring MSRP Nike \u0026 Jordan sneakers, Nike Tech Suits, The North Face coats, and New Era 59FIFTY fitted headwear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
